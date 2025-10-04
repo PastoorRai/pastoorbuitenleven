@@ -1,0 +1,23 @@
+.sale-slider { position:relative; overflow:hidden; }
+.sale-slider .slide { display:none; position:relative; background-size:cover; background-position:center; width:100%; height:400px; }
+.sale-slider .slide.active { display:block; }
+.sale-slider .slide-overlay { position:absolute; top:0; left:0; right:0; bottom:0; background:rgba(0,0,0,0.4); }
+.sale-slider .slide-content { position:absolute; bottom:30px; left:30px; color:#fff; max-width:50%; }
+.sale-slider .slide-content h2, .sale-slider .slide-content p { margin:0 0 10px; }
+.sale-slider .slide-button { display:inline-block; padding:10px 20px; background:#ff6600; color:#fff; text-decoration:none; margin-top:10px; transition:background 0.3s; }
+.sale-slider .slide-button:hover { background:#e65c00; }
+
+.sale-slider .slider-prev, .sale-slider .slider-next {
+    position:absolute; top:50%; transform:translateY(-50%);
+    background:rgba(0,0,0,0.5); color:#fff; border:none; padding:10px; cursor:pointer; font-size:24px; z-index:10; transition:background 0.3s;
+}
+.sale-slider .slider-prev:hover, .sale-slider .slider-next:hover { background:rgba(0,0,0,0.7); }
+
+.sale-slider .slider-prev { left:10px; }
+.sale-slider .slider-next { right:10px; }
+
+@keyframes fadeInUp {
+    from { opacity:0; transform:translateY(20px); }
+    to { opacity:1; transform:translateY(0); }
+}
+

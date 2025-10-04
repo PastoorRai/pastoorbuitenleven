@@ -1,0 +1,50 @@
+
+//
+//
+//  ---------------------------------------------
+
+@blog-sidebar-block__margin: 0 0 30px;
+@blog-sidebar-title__font-size: 2rem;
+
+
+
+//
+//
+//  ---------------------------------------------
+
+.mq-all() {
+
+    .blog-sidebar__title {
+        color: @text__color-grey-darkest;
+    }
+
+    .blog-sidebar__link {
+        &:link,
+        &:visited {
+            color: @text__color-grey-darker;
+        }
+
+        &:hover,
+        &:active {
+            color: @primary__color;
+        }
+
+    }
+
+    .blog-sidebar__block--recent {
+        .blog-sidebar__item {
+            padding: 4px 0;
+            .right-arrow();
+        }
+    }
+
+    &.blog-sidebar__block--tag-cloud {
+        .blog-sidebar__title {
+            text-transform: capitalize;
+        }
+
+        .blog-tags-cloud {
+            margin-right: -4px;
+        }
+    }
+}

@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Backend:etc/menu.xsd">
+    <menu>
+        <add id="Pastoor_AdminIcon::main"
+             title="Pastoor Theme"
+             module="Pastoor_AdminIcon"
+             sortOrder="100"
+             resource="Pastoor_AdminIcon::main"
+             icon="Pastoor_AdminIcon::images/icon.svg"/>
+    </menu>
+</config>

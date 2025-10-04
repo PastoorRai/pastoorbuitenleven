@@ -1,0 +1,44 @@
+
+//
+//
+//  ---------------------------------------------
+
+@product-attributes-item-spacing: 12px 8px;
+
+
+
+
+
+//
+//
+//  ---------------------------------------------
+
+.mq-all() {
+
+    .additional-attributes__item-title {
+        font-weight: normal;
+    }
+
+    .additional-attributes__item-content {
+        font-weight: bold;
+        padding-right: 30px;
+        text-align: right;
+    }
+
+    .additional-attributes__items {
+        & > .additional-attributes__item {
+
+            border-bottom: 1px solid @border-color__base;
+
+            &:nth-child(odd) {
+                background: @background__light-grey;
+            }
+        }
+    }
+}
+
+.mq-mobile() {
+    .product-blocks__content {
+        padding: 0;
+    }
+}

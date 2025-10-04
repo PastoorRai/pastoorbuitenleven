@@ -1,0 +1,65 @@
+
+//
+//
+//  ---------------------------------------------
+
+@navigation-desktop__font-size: 1.2rem;
+@navigation-desktop__font-size-l: 1.5rem;
+@navigation-desktop__font-size-xl: 1.7rem;
+@navigation-desktop__font-weight: 500;
+
+
+
+
+
+//
+//
+//  ---------------------------------------------
+
+.mq-desktop-768() {
+    .navigation {
+        .level0 {
+            &.active,
+            &.has-active {
+                > .level-top {
+                    color: #7fb2d4;
+                    background-color: #0b65ae;
+                }
+            }
+
+            & > .level-top:hover,
+            & > .level-top.ui-state-focus {
+                background-color: #09508a;
+            }
+
+            &.parent {
+                &.active,
+                &.has-active {
+                    & > .level-top {
+                        &:after {
+                            color: #7fb2d4;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+
+
+
+
+//
+//
+//  ---------------------------------------------
+
+.mq-desktop-1024-max() {
+    .navigation {
+        .level0 {
+            > .level-top {
+                padding: 0 10px;
+            }
+        }
+    }
+}

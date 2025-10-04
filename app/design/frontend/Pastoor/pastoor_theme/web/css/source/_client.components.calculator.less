@@ -1,0 +1,500 @@
+@calculator__background-color: #f1f1f1;
+@calculator__border-color: #e4e4e4;
+@calculator__font-size: 1.5rem;
+
+.mq-all() {
+    .calculator-wrapper {
+        background: @background__grey-dotted;
+        border: 1px solid @calculator__border-color;
+        color: @text__color-grey-darker;
+        overflow: auto;
+
+        .product-add-form {
+            form {
+                > div:not(.grouped) {
+                    //padding: 0 @indent__s;
+                }
+            }
+        }
+
+        .box-tocart__widgets {
+            display: inline-block;
+            float: right;
+        }
+
+        .table:not(.cart):not(.totals) {
+            &.grouped {
+                > tbody {
+                    > tr {
+                        &:nth-child(odd) {
+                            background-color: fade(@primary__color, 5%);
+                        }
+                    }
+
+                    + tbody {
+                        border: 0;
+                    }
+                }
+            }
+
+            > thead {
+                > tr {
+                    > th {
+                        border: 0;
+                        font-size: @calculator__font-size;
+                        padding: @indent__s;
+                    }
+                }
+            }
+
+            > tbody {
+                > tr {
+                    > td {
+                        padding: @indent__s;
+                        vertical-align: middle;
+
+                        &.delivery-time {
+                            width: 200px;
+                            white-space: nowrap;
+                            overflow: hidden;
+                            text-overflow: ellipsis;
+                        }
+
+                        &.col {
+                            &.price {
+                                .price-wrapper {
+                                    align-items: center;
+                                    display: flex;
+
+                                    .price-box {
+                                        .price-including-tax {
+                                            &::after {
+                                                content: '';
+                                            }
+                                        }
+
+                                        .price-excluding-tax {
+                                            display: none;
+                                        }
+                                    }
+
+                                    .prices-tier {
+                                        font-size: 1rem;
+                                        margin: 0;
+                                        padding-left: @indent__s;
+                                        text-align: center;
+                                        width: 100%;
+
+                                        .item {
+                                            margin: 0;
+
+                                            .price-including-tax {
+                                                &::after {
+                                                    margin: 0;
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+
+                            &.qty {
+                                .calculator__qty {
+                                    align-items: center;
+                                    display: flex;
+
+                                    input[type="number"].calculator__qty-input {
+                                        background-color: @color-white;
+                                        float: left;
+                                        font-size: @calculator__font-size;
+                                        height: 34px;
+                                        margin: 0 12px;
+                                        width: 60px;
+                                    }
+
+                                    .calculator__qty-change {
+                                        .lib-css(user-select, none, 1);
+                                        .lib-css(touch-callout, none, 1);
+                                        -webkit-tap-highlight-color: rgba(255, 255, 255, 0);
+                                        align-items: center;
+                                        background: @primary__color;
+                                        background-clip: padding-box;
+                                        border-radius: 22px;
+                                        box-shadow: inset 0 -2px 0 @primary__color__darker;
+                                        color: @color-white;
+                                        cursor: pointer;
+                                        display: flex;
+                                        float: left;
+                                        font-family: @font-family-name__base;
+                                        font-size: 30px;
+                                        height: 34px;
+                                        justify-content: center;
+                                        outline-style:none;
+                                        user-select: none;
+                                        width: 34px;
+
+                                        &:hover,
+                                        &:active,
+                                        &:focus {
+                                            background: @primary__color__darker;
+                                            box-shadow: inset 0 -2px 0 darken(@primary__color__darker, 7.5%);
+                                            color: @color-white;
+                                            text-decoration: none;
+                                        }
+
+                                        &.disabled {
+                                            background: @color-light-blue;
+                                            box-shadow: inset 0 -2px 0 darken(@color-light-blue, 7.5%);
+                                            cursor: default;
+
+                                            &:hover,
+                                            &:active,
+                                            &:focus {
+                                                background: @color-light-blue;
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+
+                            &.total {
+                                .row-total-price {
+                                    font-weight: 700;
+                                    width: 100%;
+
+                                    > span {
+                                        font-size: 0;
+
+                                        .price-calculated {
+                                            font-size: 1.3rem;
+                                        }
+                                    }
+
+                                    .calculated-zero {
+                                        color: @text__color__muted;
+                                        font-weight: normal;
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+
+        .box-tocart {
+            margin: 0;
+            padding: 0 20px;
+
+            .fieldset {
+                display: flex;
+                justify-content: flex-end;
+                padding-bottom: @indent__base;
+                width: 100%;
+            }
+        }
+
+        .grouped-external-supplier {
+            font-size: 1.3rem;
+        }
+
+        .box-to-cart__widgets {
+            float: right;
+            margin-top: 20px;
+        }
+    }
+
+    .stock-status {
+        .stock-icon();
+        font-size: 1rem;
+        position: relative;
+
+        &::after {
+            display: block;
+        }
+
+        &.low {
+            .stock-icon(low);
+        }
+
+        &.unavailable {
+            .stock-icon(unavailable);
+
+            strong {
+                &:hover {
+                    cursor: pointer;
+                }
+            }
+        }
+
+        span {
+            display: block;
+            font-size: 1.3rem;
+        }
+    }
+
+    .box-tocart__stock {
+        text-align: right;
+        font-size: 1.3rem;
+        margin-bottom: 2rem;
+    }
+
+    .stock {
+        font-size: 1.3rem;
+        margin-left: 24px;
+    }
+
+    .calculator__column {
+        &--price {
+
+                .price-final_price {
+                    .price {
+                        font-size: 1.3rem !important; // override nested font-size
+                        color: @text__color-grey-darker;
+                        font-weight: 500;
+                    }
+                }
+
+        }
+    }
+
+    .calculator__total-price {
+        display: flex;
+        font-weight: 700;
+        justify-content: flex-end;
+        padding: 0 20px;
+
+        table {
+            width: auto;
+
+            td {
+                vertical-align: baseline;
+
+                &.calculator__price-title {
+                    font-size: @calculator__font-size;
+                }
+
+                &.calculator__price-total {
+                    font-size: 3.2rem;
+                    color: @text__color-grey-darkest;
+                }
+            }
+        }
+    }
+}
+
+.mq-desktop-1024() {
+    .calculator-wrapper {
+        .product-add-form {
+            form {
+                > div:not(.grouped) {
+                    //padding: 0 @indent__base;
+                }
+            }
+        }
+
+        .table:not(.cart):not(.totals) {
+            > thead,
+            > tbody {
+                > tr {
+                    > th,
+                    > td {
+                        font-size: 1.5rem;
+                        padding: @indent__base;
+                    }
+                }
+            }
+
+            > tbody {
+                > tr {
+                    > td {
+                        &.col {
+                            &.price {
+                                .price-wrapper {
+                                    .prices-tier {
+                                        font-size: 1.5rem;
+                                    }
+                                }
+                            }
+
+                            &.total {
+                                .row-total-price {
+                                    > span {
+                                        font-size: 0;
+
+                                        .price-calculated {
+                                            font-size: 1.7rem;
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+
+        .box-tocart__widgets {
+            padding: 0 @indent__base;
+        }
+    }
+
+    .stock-status {
+        font-size: 1.5rem;
+    }
+
+    .calculator__column {
+        &--price {
+
+            .price-final_price {
+              .price {
+                font-size: 1.7rem !important; // override nested font-size
+                  color: @text__color-grey-darker;
+                  font-weight: 500;
+              }
+            }
+
+        }
+    }
+
+    .price-box__special-price--container {
+        .page-product-grouped & {
+            width: 50%;
+        }
+    }
+}
+
+.mq-desktop-768() {
+    .price-box__special-price--container {
+        .page-product-grouped & {
+            width: 100%;
+        }
+    }
+}
+
+.mq-mobile-640-max() {
+    .calculator-wrapper {
+        background-size: contain;
+        .table-wrapper {
+            .table:not(.cart):not(.totals) {
+                > tbody {
+                    > tr {
+                        padding: @indent__base;
+
+                        > td {
+                            font-size: 1.7rem;
+
+                            &.col {
+                                padding: @indent__s 0 !important; // override nested padding
+
+                                &.stock {
+                                    .stock-status {
+                                        padding-top: @indent__s;
+                                    }
+                                }
+
+                                &.price {
+                                    > .price-wrapper {
+                                        padding-top: @indent__s;
+
+                                        .prices-tier {
+                                            font-size: 1.7rem;
+                                        }
+                                    }
+                                }
+
+                                &.total {
+                                    margin-top: 0;
+
+                                    .row-total-price {
+                                        margin: 0;
+                                        padding-top: @indent__s;
+
+                                        > span {
+                                            font-size: 0;
+
+                                            .price-calculated {
+                                                font-size: 2.4rem;
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+
+        .box-tocart {
+            .action.primary.tocart.product-add-form__button {
+                float: none;
+                width: 100%;
+                margin-left: 0;
+            }
+        }
+
+        .stock {
+            margin-left: 0;
+        }
+    }
+
+    .stock-status {
+        font-size: 1.7rem;
+    }
+
+    .calculator__column {
+        font-size: @calculator__font-size;
+
+        &::before {
+            width: 30%;
+            min-width: 0 !important; // override nested minimal width
+        }
+
+        &--price {
+            .price-box {
+                display: inline-flex;
+                flex-direction: column;
+            }
+
+            .price-box__special-price--container {
+                margin-bottom: 1rem;
+            }
+
+            .price-including-tax {
+                .price {
+                    font-size: 2.4rem !important; // override nested font-size
+                }
+            }
+        }
+    }
+
+    .calculator__item {
+        border-bottom: 1px solid @calculator__border-color;
+    }
+
+    .calculator__qty {
+        .lib-clearfix();
+        margin-top: 10px;
+        width: 100%;
+    }
+
+    .calculator__column--total {
+        margin-top: 13px;
+
+        .row-total-price {
+            margin: @indent__s 0;
+        }
+    }
+
+}
+
+.mq-mobile-480-max() {
+    .calculator__price-title {
+        font-size: 1.4rem;
+    }
+
+    .calculator__price-total {
+        font-size: 2.6rem;
+    }
+}

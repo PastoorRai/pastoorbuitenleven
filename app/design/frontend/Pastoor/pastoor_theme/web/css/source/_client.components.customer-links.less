@@ -1,0 +1,240 @@
+
+//
+//
+//  ---------------------------------------------
+
+@customer-links-dropdown-trigger__font-size: 1rem;
+@customer-links-dropdown-trigger__font-weight: 400;
+@customer-links-dropdown-trigger__padding: 0;
+@header-customer-links-desktop-l__margin: 0;
+@header-customer-links-desktop__margin: 0;
+
+
+
+
+//
+//
+//  ---------------------------------------------
+
+.mq-all() {
+
+    .header__wislist-link {
+        li {
+            margin: 0;
+        }
+        a {
+            display: block;
+            height: 36px;
+            position: relative;
+            width: 50px;
+            .icon-wishlist_big();
+            text-indent: -9999px;
+            white-space: nowrap;
+            overflow: hidden;
+
+            &:before {
+                position: absolute;
+                left: 0;
+                top: 0;
+            }
+        }
+    }
+
+
+    .header__wislist-link,
+    .compare__link {
+        .counter {
+            .lib-css(background, @mini-cart-counter__background);
+            .lib-css(color, @mini-cart-counter__color);
+            .lib-css(height, @mini-cart-counter__height);
+            .lib-css(width, @mini-cart-counter__width);
+            .lib-css(line-height, @mini-cart-counter__line-height);
+            .lib-css(border-radius, @mini-cart-counter__border-radius);
+            .lib-css(font-size, @mini-cart-counter__font-size);
+
+            display: inline-block;
+            margin: 0 5px 0;
+            min-width: 18px;
+            overflow: hidden;
+            padding: 0 @mini-cart-counter__padding-horizontal;
+            text-align: center;
+            white-space: normal;
+            vertical-align: middle;
+            position: absolute;
+            top: 1px;
+            left: 20px;
+            text-indent: initial;
+            white-space: unset;
+        }
+    }
+
+    .compare__link {
+        position: relative;
+        display: block;
+
+        &.no-display {
+            display: none;
+        }
+
+        &:before {
+            margin: 0 10px;
+            content: '';
+            display: block;
+            height: 22px;
+            width: 28px;
+            background: url('../images/icon-compare.png') no-repeat;
+            background-size: contain;
+            background-position: center;
+        }
+
+        .counter {
+            top: -6px;
+            left: 25px;
+        }
+    }
+}
+
+
+
+
+//
+//
+//  ---------------------------------------------
+
+.mq-mobile() {
+
+    .header__logo {
+        .logo {
+            left: 50px;
+            max-width: 124px;
+            line-height: 42px;
+        }
+    }
+
+    .header__wislist-link {
+        float: left;
+        margin-top: 2px;
+
+        a {
+            width: 41px;
+        }
+
+        .counter {
+            left: 18px;
+        }
+    }
+
+    .header__compare {
+        float: left;
+        margin-top: 9px;
+        margin-right: 9px;
+    }
+
+    .compare__link {
+        &:before {
+            margin: 0;
+        }
+    }
+
+    .compare__link {
+        .counter {
+            left: 15px;
+        }
+    }
+
+}
+
+
+
+
+//
+//
+//  ---------------------------------------------
+
+.mq-desktop-768() {
+
+    .header__login-link {
+        padding-bottom: 4px;
+
+        a {
+            &:link,
+            &:visited,
+            &:hover,
+            &:active {
+                color: @text__color-grey;
+            }
+        }
+
+    }
+
+    .customer-links__item {
+        font-size: 1.3rem;
+    }
+
+    .customer-links__dropdown {
+        .dropdown__trigger {
+            padding: 5px 5px 4px;
+            color: @text__color-grey;
+            font-size: 1.3rem;
+
+            &.active:before {
+                bottom: 0px;
+                z-index: 1001;
+            }
+        }
+
+        .dropdown__content {
+            margin-top: 0;
+            z-index: 1000;
+        }
+    }
+
+    .header__wislist-link {
+        order: 3;
+    }
+
+    .header__mini-cart {
+        order: 4;
+    }
+
+    .mini-cart__items-wrapper {
+        max-height: 50vh;
+    }
+}
+
+
+
+
+//
+//
+//  ---------------------------------------------
+
+.mq-desktop-1024() {
+
+    .customer-links__item,
+    .customer-links__dropdown {
+        .dropdown__trigger {
+            font-size: 1.3rem;
+        }
+    }
+}
+
+
+
+
+//
+//
+//  ---------------------------------------------
+
+.mq-desktop-1440() {
+
+    .customer-links__dropdown {
+        .dropdown__trigger {
+            font-size: 1.4rem;
+        }
+    }
+
+    .customer-links__item {
+        font-size: 1.4rem;
+    }
+}

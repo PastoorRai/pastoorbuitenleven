@@ -1,0 +1,74 @@
+
+
+
+
+//
+//
+//  ---------------------------------------------
+
+.mq-all(){
+    .advice-widget {
+        border-bottom: 1px solid @border-color__base;
+        margin-top: 20px;
+
+        &__wrapper {
+            .lib-css(display, flex);
+            .lib-css(align-items, flex-end);
+        }
+
+        &__image-wrapper {
+            width: 40%;
+            .lib-css(flex, 1 1 40%);
+            padding-right: 15px;
+            max-width: 160px;
+        }
+
+        &__caption {
+            width: 60%;
+            .lib-css(flex, 1 1 60%);
+            .lib-css(align-self, center);
+            padding: 15px 0;
+        }
+
+        &__title {
+            color: @primary__color;
+            font-weight: bold;
+            font-size: 1.8rem;
+
+            span {
+                display: block;
+                color: @text__color-grey-darkest;
+                font-family: @heading-font__additional;
+                font-weight: normal;
+                font-size: 2rem;
+            }
+        }
+
+        &__link {
+            .phone-link(
+                @font-size: 1.6rem,
+                @margin-right: 0
+            );
+
+            &:before {
+                margin-left: -5px;
+            }
+        }
+
+    }
+}
+
+
+
+
+//
+//
+//  ---------------------------------------------
+
+.mq-desktop-1024-max() {
+    .advice-widget {
+        &__image-wrapper {
+            display: none;
+        }
+    }
+}

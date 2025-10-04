@@ -1,0 +1,60 @@
+.mq-all(){
+    .opc-block-summary {
+        .product-item {
+            .subtotal {
+                text-align: right;
+                width: 100%;
+
+                .price-including-tax {
+                    font-weight: 700;
+                }
+
+                .price-excluding-tax {
+                    color: @text__color__muted;
+                    font-size: 1.2rem;
+                }
+            }
+        }
+    }
+
+    button.js-cart-discount__button--apply{
+        color: @secondary__color;
+        border: 1px solid @secondary__color;
+        background: white;
+
+        &:hover{
+            color: white;
+            background: @secondary__color;
+        }
+    }
+
+    .checkout-index-index .loading-mask {
+        z-index: 999;
+    }
+
+    .field[name="shippingAddress.postcode"] {
+        .message.warning {
+            display: none;
+        }
+    }
+
+    .field-tooltip {
+        .label {
+            &:extend(.abs-visually-hidden all);
+        }
+    }
+}
+
+.mq-desktop-768() {
+    .checkout-container {
+        margin-top: 3rem;
+    }
+}
+
+.mq-mobile() {
+    .checkout-onepage-success {
+        h1 {
+            font-size: 2.5rem;
+        }
+    }
+}

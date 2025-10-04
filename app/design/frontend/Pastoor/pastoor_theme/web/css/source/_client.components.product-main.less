@@ -1,0 +1,95 @@
+//
+//
+//  ---------------------------------------------
+
+.mq-all() {
+    .product-add-form .product-options-wrapper .field:not(.date) > .control {
+        width: 100% !important;
+        margin-bottom: 15px;
+    }
+}
+
+//
+//
+//  ---------------------------------------------
+
+.mq-desktop-768() {
+
+    .page-product-grouped {
+        .product-main {
+            display: block;
+        }
+
+        .product-main__impression,
+        .product-main__information {
+            width: 100%;
+            display: block;
+        }
+    }
+
+    .product-main__impression {
+        width: 40%;
+        .lib-css(flex, 1 1 40%);
+    }
+    .product-main__information {
+        width: 60%;
+        .lib-css(flex, 1 1 60%);
+    }
+
+}
+
+
+
+
+
+//
+//
+//  ---------------------------------------------
+
+.mq-desktop-1024() {
+    .product-blocks__block--attributes.product-blocks__block {
+        padding-right: 2.5rem;
+    }
+
+    .page-product-grouped {
+        .product-main {
+            .lib-css(display, flex);
+        }
+
+        .product-main__impression {
+            width: 40%;
+            .lib-css(flex, 1 1 40%);
+            padding-left: 20px;
+        }
+        .product-main__information {
+            width: 60%;
+            .lib-css(flex, 1 1 60%);
+        }
+    }
+}
+
+
+
+
+
+//
+//
+//  ---------------------------------------------
+
+.mq-desktop-1440() {
+
+    .page-product-grouped {
+        .product-main {
+            .lib-css(display, flex);
+        }
+
+        .product-main__impression {
+            width: 50%;
+            .lib-css(flex, 1 1 50%);
+        }
+        .product-main__information {
+            width: 50%;
+            .lib-css(flex, 1 1 50%);
+        }
+    }
+}

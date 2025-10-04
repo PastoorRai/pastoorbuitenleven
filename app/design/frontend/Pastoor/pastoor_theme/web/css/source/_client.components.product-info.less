@@ -1,0 +1,290 @@
+
+//
+//
+//  ---------------------------------------------
+
+@product-add-form-button-desktop__max-width: false;
+
+
+
+//
+//
+//  ---------------------------------------------
+
+.mq-all() {
+
+    .action.primary.customize {
+        .lib-button-primary();
+        box-shadow: inset 0 -2px 0 @secondary__color__dark;
+
+        &:hover {
+            box-shadow: inset 0 -2px 0 @secondary__color__dark;
+        }
+    }
+
+    .product-info__short-description {
+        text-transform: none;
+        .std-text();
+        margin-bottom: 0;
+    }
+
+    .product-attributes-top {
+        text-transform: none;
+        .std-text();
+
+        li {
+            .lib-css(display, flex);
+            .lib-css(align-items, center);
+        }
+
+        .col.data {
+            margin-left: 5px;
+        }
+    }
+
+    .product-attributes-top__swatches {
+        margin-top: 15px;
+
+        ul {
+            .lib-css(display, flex);
+            .lib-css(align-items, center);
+
+            li {
+                display: inline-block;
+                margin-right: 20px;
+            }
+        }
+
+        img.product-attributes-top__swatch {
+            max-height: 50px;
+        }
+    }
+
+    .additional-attributes__wrapper__group-title {
+        padding: 12px 8px;
+        color: @primary__color;
+        font-weight: bold;
+        font-size: 1.8rem;
+    }
+
+    .additional-attributes__group:not(:first-child) {
+        .additional-attributes__wrapper__group-title {
+            margin-top: 10px;
+        }
+    }
+
+    .product-addto-links {
+        .lib-css(display, flex);
+        width: 100%;
+
+        .action {
+
+            &.towishlist {
+                white-space: nowrap;
+                margin-right: 15px;
+                .icon-wishlist_small();
+                &:before {
+                    width: 30px;
+                    height: 30px;
+                    position: relative;
+                    top: 12px;
+                    margin-right: 8px;
+                }
+            }
+
+            &.tocompare {
+                white-space: nowrap;
+                .icon-compare();
+                &:before {
+                    width: 30px;
+                    height: 30px;
+                    position: relative;
+                    top: 12px;
+                    margin-right: 8px;
+                }
+            }
+
+            &:link,
+            &:hover,
+            &:active,
+            &:visited {
+                color: @primary__color;
+            }
+        }
+    }
+
+    .product-info__links {
+        a {
+            &:link,
+            &:hover,
+            &:active,
+            &:visited {
+                color: @primary__color;
+                text-decoration: underline;
+            }
+            &:hover {
+                text-decoration: none;
+            }
+        }
+    }
+
+    .product-info__price {
+        .price-box .price-box__price-wrapper .price {
+            font-size: 3.2rem;
+        }
+    }
+
+    .product-usps {
+        margin-top: 30px;
+
+        li {
+            padding-left: 38px;
+            margin-top: 15px;
+            position: relative;
+            .icon-tick_big();
+            &:before {
+                position: absolute;
+                left: 2px;
+                top: -2px;
+            }
+        }
+    }
+
+    .product-info-main {
+        .pricing {
+            display: none;
+        }
+    }
+
+    .box-tocart {
+        margin-bottom: 20px;
+        display: grid;
+        float: right;
+
+        &__widgets {
+            margin-top: 20px;
+
+            .techtwo-widget {
+                padding-left: 0;
+                padding-right: 0;
+            }
+        }
+
+        .stock-status{
+            text-align: right;
+        }
+
+        .fieldset {
+            .lib-css(display, flex);
+        }
+
+        .action.tocart.product-add-form__button {
+            font-size: 1.8rem;
+            padding: 14px 20px;
+            margin-bottom: 0;
+            .lib-css(display, flex);
+            .lib-css(justify-content, center);
+            .lib-css(align-items, center);
+
+            &:before {
+                content: '';
+                margin-right: 10px;
+                display: inline-block;
+                background: url('../images/icon-cart-white.svg') center center no-repeat;
+                width: 25px;
+                height: 20px;
+                background-size: contain;
+            }
+        }
+
+        input.input-text.qty {
+            width: 62px;
+            font-size: 1.5rem;
+        }
+    }
+
+    .fieldset > .product-add-form__qty {
+        .lib-css(display, flex);
+        align-items: center;
+        margin: 0 10px 0 0;
+    }
+
+    .fieldset > .field > .product-add-form__qty-label {
+        margin-bottom: 0;
+        margin-right: 10px;
+        font-size: 1.5rem;
+    }
+}
+
+.mq-desktop-1024() {
+    .product-info__price .price-box--both-prices .price-excluding-tax {
+        font-size: 1.8rem;
+    }
+}
+
+.mq-desktop-768() {
+    .product-add-form {
+        body:not(.page-product-grouped):not(.page-product-bundle) & {
+            //display: flex;
+            width: 100%;
+            border-top: 1px solid #e9e9e9;
+            padding-top: 2rem;
+            //text-align: right;
+            flex-direction: row;
+            flex-flow: row-reverse;
+        }
+    }
+
+    .product-info__price .price-box--both-prices .price-excluding-tax {
+        font-size: 1.8rem;
+    }
+}
+
+
+//
+//
+//  ---------------------------------------------
+
+.mq-mobile-480-max() {
+    .product-addto-links {
+        .lib-css(flex-direction, column);
+    }
+}
+
+.grouped-product-dropdown {
+    margin-right: 50px;
+}
+
+
+
+
+//
+//
+//  ---------------------------------------------
+
+.mq-mobile-640-max() {
+    .box-tocart {
+        float:left !important;
+    }
+    .box-tocart .stock-status {
+        float: left !important;
+        width: 100%;
+        text-align: left;
+    }
+
+    .product-info__add-form {
+        .box-tocart {
+            .fieldset {
+                .lib-css(flex-direction, column);
+            }
+
+            .product-add-form__actions {
+                margin-top: 20px;
+            }
+
+            .action.tocart.product-add-form__button {
+                font-size: 1.6rem;
+            }
+        }
+    }
+}

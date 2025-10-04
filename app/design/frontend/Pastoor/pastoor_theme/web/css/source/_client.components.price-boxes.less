@@ -1,0 +1,128 @@
+
+//
+//
+//  ---------------------------------------------
+
+@price-box__color: @price-box-both__color;
+
+
+
+
+
+//
+//
+//  ---------------------------------------------
+
+.mq-all() {
+    .price-box {
+        &:not(.price-box--both-prices) {
+            .price {
+                font-size: 1.3rem;
+                font-weight: normal;
+            }
+        }
+    }
+
+    .layered-navigation__filter-option-title {
+        font-family: @button__font-family;
+    }
+
+    .price-box__special-price--container {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .price-box__discount {
+        .page-product-grouped & {
+            color: @secondary__color;
+            margin: auto 0;
+            white-space: nowrap;
+        }
+    }
+
+    .price-box--both-prices {
+        .price-box__special-price {
+            text-align: center;
+
+            .calculator__item & {
+                text-align: left;
+            }
+        }
+    }
+}
+
+
+
+
+
+//
+//
+//  ---------------------------------------------
+
+.mq-desktop-768() {
+    .price-box {
+        &:not(.price-box--both-prices) {
+            .price {
+                font-size: 1.3rem;
+                font-weight: normal;
+            }
+        }
+
+        .price-box__price-wrapper {
+            .price {
+                font-size: 1.8rem;
+                font-weight: 500;
+            }
+        }
+
+        .old-price {
+            width: 100%;
+            .price {
+                font-size: 1.6rem;
+            }
+        }
+    }
+}
+
+
+
+
+
+//
+//
+//  ---------------------------------------------
+
+.mq-desktop-1024() {
+    .price-box {
+        &:not(.price-box--both-prices) {
+            .price {
+                font-size: 1.3rem;
+                font-weight: normal;
+            }
+        }
+
+        .price-box__price-wrapper {
+            .price {
+                font-size: 1.8rem;
+                font-weight: 500;
+            }
+        }
+
+        .old-price {
+            width: 100%;
+            .price {
+                font-size: 1.6rem;
+            }
+        }
+    }
+
+    .price-box--both-prices {
+        .price-box__special-price {
+            text-align: center;
+
+            .calculator__item & {
+                text-align: left;
+            }
+        }
+    }
+}

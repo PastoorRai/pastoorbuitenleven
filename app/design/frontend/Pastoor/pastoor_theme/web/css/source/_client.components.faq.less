@@ -1,0 +1,103 @@
+
+//
+//
+//  ---------------------------------------------
+
+.mq-all() {
+
+    .loffaq-search-wrapper {
+        #faq-search {
+            .faqkeyword {
+                padding-left: 20px;
+            }
+
+            .btn-submit {
+                border-top-right-radius: 22px;
+                border-bottom-right-radius: 22px;
+                padding-right: 20px;
+                background-color: @secondary__color;
+
+                &:hover {
+                    background-color: @secondary__color__darker;
+                }
+            }
+        }
+
+        .loffaq-search {
+            margin: 0;
+        }
+    }
+
+    h3.faqcat-title {
+        font-weight: normal;
+    }
+
+    
+    .faqcat-block h3.faqcat-title {
+        color: @text__color;
+        border-bottom: 0;
+        margin-bottom: 0.5rem;
+
+        > .line,
+        > .fa {
+            display: none;
+        }
+
+        .pull-right {
+            color: @text__color;
+        }
+    }
+
+    .question-list {
+        .panel-collapse {
+            a {
+                color: @primary__color;
+                text-decoration: underline;
+    
+                &:hover {
+                    color: @primary__color;
+                    text-decoration: none;
+                }
+            }
+        }
+
+        .panel-heading {
+            .panel-title {
+                font-weight: inherit;
+                color: @primary__color;
+
+                &:before {
+                    .fa-icon();
+                    font-size: 18px;
+                }
+            }
+
+            &.collapsed {
+                .panel-title:before {
+                    content: @fa-var-plus-circle;
+                }
+            }
+
+            &.active {
+                .panel-title {
+                    font-weight: inherit;
+
+                    &:before {
+                        content: @fa-var-minus-circle;
+                    }
+                }
+            }
+        }
+    }
+}
+
+
+
+
+//
+//
+//  ---------------------------------------------
+
+.mq-desktop-1024() {
+
+}

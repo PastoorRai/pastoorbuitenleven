@@ -1,0 +1,90 @@
+//
+//
+//  ---------------------------------------------
+
+.mq-all() {
+    .fotorama__caption {
+        display: none;
+    }
+
+    .product-media {
+        position: relative;
+
+        .fotorama__stage {
+            margin-bottom: 20px;
+        }
+
+        .fotorama__thumb-border {
+            border-color: @border-color__base;
+        }
+
+        .fotorama__nav--thumbs .fotorama__nav__frame {
+            .lib-css(opacity, 0.5);
+
+            &.fotorama__active {
+                .lib-css(opacity, 1);
+            }
+        }
+    }
+
+    .fotorama.fotorama--fullscreen {
+        z-index: 100000 !important;
+    }
+}
+
+//
+//
+//  ---------------------------------------------
+
+.mq-mobile() {
+    .product-media {
+        max-width: 400px;
+        margin: 0 auto;
+    }
+}
+
+//
+//
+//  ---------------------------------------------
+
+.mq-mobile-480-max() {
+    .product-media {
+        max-width: 300px;
+    }
+}
+
+//
+//
+//  ---------------------------------------------
+
+.mq-desktop-768() {
+    .product-list--grid {
+        .product-list__item:not(.product-list-widget__item) {
+            .product-image-photo {
+                max-width: 260px;
+            }
+        }
+    }
+
+    .product-media {
+        max-width: 525px;
+        margin: auto;
+    }
+}
+
+//
+//
+//  ---------------------------------------------
+
+.mq-desktop-1024() {
+    .product-list--grid {
+        .product-list__item:not(.product-list-widget__item) {
+            .product-image-photo {
+                max-width: 100%;
+                max-height: 100%;
+                width: inherit;
+                object-fit: contain;
+            }
+        }
+    }
+}

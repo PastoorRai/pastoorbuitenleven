@@ -1,0 +1,27 @@
+.mq-all() {
+  [data-role="readmore"] {
+
+    [data-role="content"] {
+      overflow: hidden;
+      max-height: 0;
+
+      &.active {
+        position: relative;
+        max-height: none;
+      }
+
+    }
+    [data-role="trigger"] {
+      display: block;
+    }
+  }
+
+  .collapsible-read-more {
+    cursor: pointer;
+    margin-top: 12px;
+    color: @primary__color;
+    font-weight: bold;
+    text-decoration: underline;
+    text-align: right;
+  }
+}

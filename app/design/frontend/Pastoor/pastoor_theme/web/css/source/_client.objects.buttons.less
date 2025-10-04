@@ -1,0 +1,40 @@
+
+//
+//
+//  ---------------------------------------------
+
+.lib-techtwo-button (
+    @_button-type: default,
+    @_button__box-shadow: @button__box-shadow,
+    @_button__hover__box-shadow: @button__hover__box-shadow
+) {
+    .lib-css(box-shadow, @_button__box-shadow);
+    .lib-css(transition, none);
+
+    &:hover,
+    &:active,
+    &:focus {
+        .lib-css(box-shadow, @_button__hover__box-shadow);
+    }
+
+    & when (@_button-type = primary) {
+        .lib-css(box-shadow, @button-primary__box-shadow);
+        border: 0;
+
+        &:hover,
+        &:active,
+        &:focus {
+            .lib-css(box-shadow, @button-primary__hover__box-shadow);
+            border: 0;
+        }
+    }
+
+    & when (@_button-type = default) {
+        &:hover,
+        &:active,
+        &:focus {
+            border: 0;
+            padding: 12px 21px;
+        }
+    }
+}

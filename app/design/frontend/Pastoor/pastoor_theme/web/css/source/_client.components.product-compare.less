@@ -1,0 +1,47 @@
+.mq-all(){
+    .table-comparison{
+        tbody{
+            tr:nth-child(even){
+                background-color: @background__light-grey;
+            }
+        }
+
+        .remove.product{
+            .action.delete{
+                margin-bottom: 10px;
+
+                &:before{
+                    color: @secondary__color;
+                    font-weight: 700;
+                }
+            }
+        }
+
+        .actions-primary{
+            float: left;
+        }
+
+        .action.tocart {
+            white-space: normal;
+        }
+
+        .action.towishlist{
+
+            &:before{
+                content: "";
+                width:36px;
+                height: 35px;
+                background: url('../images/css_sprites.png') -219px -126px;
+                position: relative;
+                float: left;
+                margin-left: 10px;
+            }
+
+            span{
+                display: none;
+            }
+        }
+
+
+    }
+}

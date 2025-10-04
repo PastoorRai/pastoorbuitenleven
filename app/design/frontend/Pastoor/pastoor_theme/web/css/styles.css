@@ -1,0 +1,8 @@
+:root {
+  --primary-color:#000;
+  --secondary-color:#fff;
+  --highlight-color:#e53935;
+  --font-main:'Fira Sans', sans-serif;
+  --font-secondary:'Bradley Hand',cursive;
+}
+/* Header, slider, off-canvas, responsive CSS hier... (gebruik de eerder geschreven CSS) */

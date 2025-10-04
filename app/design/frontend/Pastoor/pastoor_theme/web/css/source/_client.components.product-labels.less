@@ -1,0 +1,50 @@
+
+//
+//
+//  ---------------------------------------------
+
+.mq-all() {
+	span.product-label {
+		padding: 0;
+		background-color: transparent;
+		border-radius: 40px;
+
+		.product-label-discount,
+		.product-label-attribute--text {
+			display: inline-block;
+			color: white;
+			font-weight: 700;
+			padding: 7px 14px;
+			font-size: 1.4rem;
+			border-radius: 40px;
+		}
+
+		.product-label-discount {
+			background-color: @primary__color;
+		}
+	}
+
+	.product-media,
+	.product-list__item-photo {
+		.product-label {
+			right: auto;
+			left: 0;
+			bottom: auto;
+			top: 0;
+		}
+	}
+
+
+	.product-list__item-photo {
+		.product-label {
+			left: -5px;
+			top: -5px;
+
+			.product-label-discount,
+			.product-label-attribute--text {
+				padding: 6px 10px;
+				font-size: 1.3rem;
+			}
+		}
+	}
+}

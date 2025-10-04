@@ -1,0 +1,317 @@
+
+//
+//
+//  _____________________________________________
+
+@pagernav__height: 60px;
+@pagernav-bullet__size: 13px;
+@pagernav__color: #bbb;
+@pagernav-active__color: #333;
+@progress__height: 6px;
+@progress__color: #dedddd;
+@progress-active__color: @secondary__color;
+@hotspot__size: 30px;
+@slider-tooltip__border-radius: 14px;
+@slider-tooltip__padding: 20px;
+
+
+
+
+//
+//
+//  _____________________________________________
+
+.mq-all() {
+
+    .lookbookslider-container {
+        margin-top: 20px;
+        .cycle-paused {
+            &:after {
+                display: none;
+            }
+        }
+
+        #progress {
+            background: @progress-active__color;
+            position: absolute;
+            bottom: -@progress__height;
+            left: -1px;
+            right: -1px;
+        }
+
+        .pagernav {
+            position: relative;
+            height: @pagernav__height;
+            background: @background__grey-dotted repeat;
+            border-bottom: @progress__height solid @progress__color;
+            border-right: 1px solid @progress__color;
+            border-left: 1px solid @progress__color;
+            margin: 0 auto;
+
+            .pagernav__title {
+                .lib-css(display, flex);
+                .lib-css(align-items, center);
+                height: @pagernav__height;
+                min-height: @pagernav__height;
+                padding: 0 10px;
+                margin-top: -4px;
+                font-size: 1.5rem;
+                white-space: pre-wrap;
+
+                &:before {
+                    content: '';
+                    display: inline-block;
+                    background: transparent;
+                    border: 2px solid #c3e0a6;
+
+                    width: @pagernav-bullet__size;
+                    height: @pagernav-bullet__size;
+                    border-radius: @pagernav-bullet__size;
+                    margin-right: 15px;
+                    margin-top: 0px;
+                }
+            }
+
+            ul {
+                padding: 0;
+                max-width: @screen__xl;
+                margin: 0 auto;
+
+                li.thumb {
+                    visibility: visible !important; // override inline styling
+                    color: @pagernav__color;
+                    text-align: left;
+
+                    &:hover,
+                    &.cycle-slide-active {
+                        color: @pagernav-active__color;
+
+                        .pagernav__title {
+
+                            &:before {
+                                background: @secondary__color;
+                                border-color: @secondary__color;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+
+        .cycle-slideshow1 {
+            margin: 0 auto;
+        }
+
+        .slider-wrapper {
+            margin: 0 auto;
+            visibility: hidden;
+        }
+
+        .slider-loader {
+            position: relative;
+            height: 100px;
+            &__loader {
+                .lib-loader();
+                position: absolute;
+            }
+        }
+
+        .slide {
+            .hotspot {
+                background: white;
+                border-radius: @hotspot__size;
+                width: @hotspot__size !important; // override inline styling
+                height: @hotspot__size !important; // override inline styling
+                .lib-css(display, flex);
+                .lib-css(justify-content, center);
+                .lib-css(align-items, center);
+                .lib-css(box-shadow, 0px 2px 10px 0px rgba(0,0,0,0.75));
+                cursor: pointer;
+
+                &:before {
+                    .fa-icon();
+                    content: @fa-var-plus;
+                    color: @secondary__color;
+                    font-size: 1.6rem;
+                }
+
+                &:hover {
+                    &:before {
+                        content: @fa-var-minus;
+                    }
+                }
+
+                .product-info {
+                    background: white;
+                    font: inherit;
+                    padding: 0;
+                    border-top: 0;
+                    min-width: 320px;
+                    height: auto !important; // override inline styling
+                    .lib-css(border-radius, @slider-tooltip__border-radius);
+                    .lib-css(box-shadow, 0px 2px 10px 0px rgba(0,0,0,0.75));
+                    cursor: default;
+
+                    // Unset styling
+                    a {
+                        font: inherit;
+                        margin-bottom: inherit;
+                        color: inherit;
+                    }
+
+                    img {
+                        position: inherit;
+                        max-width: 80px;
+                    }
+
+                    .slider-tooltip__more-info {
+                        .lib-techtwo-button(primary);
+                        .right-arrow();
+                        .lib-css(transition, inherit);
+
+                        &:after {
+                            font-size: 1.3rem;
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    .slider-tooltip__body {
+        .lib-css(display, flex);
+        padding: @slider-tooltip__padding;
+    }
+
+    .slider-tooltip__title {
+        padding-left: 15px;
+        color: @primary__color;
+        font-size: 1.7rem;
+        font-weight: 500;
+        .right-arrow();
+
+        a {
+            color: @primary__color;
+        }
+    }
+
+    .slider-tooltip__price {
+        .price-box:not(.price-box--both-prices),
+        .price-including-tax {
+            .price {
+                font-size: 16px !important; // override styling
+                color: #666 !important; // override styling
+            }
+        }
+
+        .price-excluding-tax {
+            display: none;
+        }
+
+        .price-including-tax {
+            &:after {
+                display: none;
+            }
+        }
+    }
+
+    .slider-tooltip__image-src {
+        border: 1px solid @primary__color;
+    }
+
+    .slider-tooltip__footer {
+        background: @background__grey-dotted repeat;
+        .lib-css(display, flex);
+        .lib-css(align-items, center);
+        .lib-css(justify-content, space-between);
+        padding: 12px @slider-tooltip__padding;
+        border-top: 1px solid #ddd;
+    }
+
+    .slide__caption {
+        display: none;
+    }
+}
+
+
+
+
+//
+//
+//  _____________________________________________
+
+.mq-mobile() {
+    .lookbookslider-container {
+        .slide {
+            .hotspot {
+                display: none;
+            }
+        }
+
+        .pagernav {
+            display: block !important; // override styling
+
+            .cycle-carousel-wrap {
+                right: 0;
+            }
+
+            .pagernav__title {
+                padding: 0;
+            }
+
+            .pagernav__title-text {
+                display: none;
+            }
+
+            ul {
+                li.thumb {
+                    width: auto !important; // override inline styling
+                }
+            }
+        }
+    }
+
+    .slide__caption {
+        display: block;
+
+        .slide__caption-link {
+            display: block;
+            position: absolute;
+            bottom: 0;
+            top: 0;
+            width: 100%;
+        }
+
+        .slide__caption-title {
+            display: block;
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            padding: 10px;
+            color: white;
+            text-shadow: 1px 1px #000;
+            font-size: 2rem;
+            .lib-css(background, linear-gradient(to bottom, rgba(0,0,0,0) 0%,rgba(0,0,0,0.65) 100%));
+        }
+    }
+}
+
+
+
+
+//
+//
+//  _____________________________________________
+
+.mq-desktop-1024() {
+    .lookbookslider-container {
+        .pagernav {
+            .pagernav__title {
+                font-size: 1.8rem;
+            }
+        }
+    }
+}
+
+

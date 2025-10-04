@@ -1,0 +1,47 @@
+
+//
+//
+//  ---------------------------------------------
+
+.mq-mobile-640() {
+
+    .product-list--grid {
+        .product-list__item:not(.product-list-widget__item) {
+            width: 100%/2;
+        }
+    }
+}
+
+
+
+
+//
+//
+//  ---------------------------------------------
+
+.mq-desktop-768() {
+
+    .product-list--grid {
+        .product-list__item:not(.product-list-widget__item) {
+            width: 100%/2;
+
+            .page-products & {
+                width: 100%/2;
+            }
+
+            .page-products.page-layout-1column & {
+                width: 100%/4;
+            }
+
+            .page-products.page-layout-3columns & {
+                width: 100%/2;
+            }
+
+            .page-products.page-layout-2columns-right & {
+                width: 100%/4;
+            }
+        }
+    }
+}
+
+

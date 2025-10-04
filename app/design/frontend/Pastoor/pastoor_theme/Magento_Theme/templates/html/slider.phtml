@@ -1,0 +1,24 @@
+/* =====================================
+   slider.phtml
+   ===================================== */
+<div class="sale-slider">
+  <div class="slide" style="background-image:url('<?= $block->getViewFileUrl('images/achtergrond1.jpg') ?>')">
+    <div class="slide-overlay"></div>
+    <div class="slide-content">
+      <h2>Attentie – Sale!</h2>
+      <p>Alle aanbiedingen deze week.</p>
+      <a href="/sale" class="slide-button">Bekijk Sale</a>
+    </div>
+  </div>
+  <div class="slide" style="background-image:url('<?= $block->getViewFileUrl('images/achtergrond2.jpg') ?>')">
+    <div class="slide-overlay"></div>
+    <div class="slide-content">
+      <h2>Nieuw Binnen!</h2>
+      <p>Bekijk de laatste producten.</p>
+      <a href="/nieuw" class="slide-button">Bekijk</a>
+    </div>
+  </div>
+
+  <button class="slider-prev" aria-label="Vorige slide"></button>
+  <button class="slider-next" aria-label="Volgende slide"></button>
+</div>

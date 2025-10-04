@@ -1,0 +1,126 @@
+.email-non-inline() {
+
+    table{
+        width: 100%;
+    }
+
+    .order-details {
+        width: 100%;
+    }
+
+    .email-items {
+
+        .lib-table(@table__width, 0);
+
+        tfoot {
+            > tr {
+                > th,
+                > td {
+                    background-color: @email__background-color;
+                }
+            }
+        }
+
+        > thead,
+        > tbody {
+            > tr {
+                > th {
+                    padding: @email-content__padding__base;
+                }
+
+                > td {
+                    padding: @email-content__padding__base;
+
+                    &.message-gift {
+                        border-top: none;
+                        padding-top: 0;
+                    }
+                }
+            }
+        }
+
+        > tbody {
+            > tr {
+                > th,
+                > td {
+                    border-top: @table__border-width @table__border-style @table__border-color;
+                }
+
+                & + tr {
+                    > th,
+                    > td {
+                        border-top: 0;
+                    }
+                }
+            }
+        }
+
+        p {
+            margin-bottom: 0;
+        }
+
+        .product-name {
+            font-weight: @font-weight__bold;
+            margin-bottom: @email-content__padding__s;
+        }
+
+        .has-extra .sku {
+            margin-bottom: @email-content__padding__base;
+        }
+
+        .item-info {
+            dl {
+                margin-bottom: 0;
+
+                dt,
+                dd {
+                    margin-bottom: 0;
+                    padding-bottom: 0;
+                }
+
+                dd {
+                    padding-left: @email-content__padding__base;
+                }
+            }
+        }
+
+        .item-qty {
+            text-align: center;
+        }
+
+        .item-price {
+            text-align: right;
+        }
+
+        .item-extra {
+            padding-top: 0;
+        }
+
+        .order-totals {
+            > tr {
+                > th {
+                    font-weight: @font-weight__regular;
+                }
+
+                > th,
+                > td {
+                    padding: @email-content__padding__base;
+                    text-align: right !important;
+                }
+
+                & + tr {
+                    th,
+                    td {
+                        padding-top: 0;
+                    }
+                }
+            }
+
+            .price {
+                white-space: nowrap;
+            }
+        }
+
+    }
+
+}

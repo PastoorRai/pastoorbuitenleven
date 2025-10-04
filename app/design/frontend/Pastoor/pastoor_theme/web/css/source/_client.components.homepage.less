@@ -1,0 +1,256 @@
+
+//
+//
+//  ---------------------------------------------
+
+.mq-all() {
+
+    .home-mobile-visual {
+        .lib-css(display, none);
+    }
+
+    .home-text-video__wrapper {
+        .lib-css(display, flex);
+        .lib-css(align-items, stretch);
+        .lib-css(flex-wrap, wrap);
+        clear: both;
+    }
+
+    .home-text-video {
+        .lib-css(order, 3);
+
+        &.first-in-row {
+            .lib-css(order, 1);
+        }
+    }
+
+    .techtwo-widget--button {
+        .lib-css(order, 4);
+
+        &.first-in-row {
+            .lib-css(order, 2);
+        }
+    }
+
+    .products-list-widget__title {
+        color: @primary__color;
+        font-size: 2.4rem;
+        font-weight: 700;
+        span {
+            color: @text__color-grey-darkest;
+            font-family: @heading-font__additional;
+            font-size: 3rem;
+            font-weight: 400;
+        }
+    }
+
+    .page-section__full-width {
+        background: @background__grey-dotted;
+        border-top: 1px solid @border-color__base;
+        border-bottom: 1px solid @border-color__base;
+    }
+
+    .techtwo-widget.home-phone {
+        margin-bottom: 0;
+
+        .text-widget__link {
+            .phone-link();
+        }
+    }
+
+    .home-feedback-company__wrapper {
+        iframe {
+            display: block;
+            margin: 0 auto 30px;
+        }
+    }
+
+    .image-slider-widget__button {
+        .lib-techtwo-button(primary);
+    }
+
+    .home-slider__wrapper {
+
+        .text-widget {
+            padding: 15px;
+            width: 100%;
+            background-color: @color-white;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            height: 100%;
+
+            &__text {
+                margin: 0;
+
+                ul {
+
+                    & > li {
+                        list-style: none;
+
+                        a {
+                            padding: 15px 30px;
+                            text-decoration: none;
+                            display: block;
+
+                            &::before {
+                                .fa-icon();
+                                content: @fa-var-arrow-right;
+                                font-size: 16px;
+                                line-height: 24px;
+                                position: absolute;
+                                margin-left: -30px;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+
+
+
+        &:after {
+            display: table;
+            content: '';
+            clear: both;
+        }
+    }
+}
+
+
+
+
+//
+//
+//  ---------------------------------------------
+
+.mq-mobile() {
+    .home-mobile-visual {
+        .lib-css(display, block);
+    }
+
+    .home-family-business__wrapper {
+        .techtwo-widget {
+            padding-left: 0;
+            padding-right: 0;
+        }
+    }
+
+    .page-section__full-width {
+        .page-section__inner {
+            &:before {
+                display: none;
+            }
+        }
+    }
+}
+
+
+
+
+
+//
+//
+//  ---------------------------------------------
+
+.mq-desktop-768() {
+    .home-mobile-visual {
+        .lib-css(display, none);
+    }
+
+    .home-text-video {
+        .lib-css(order, 2);
+
+        &.first-in-row {
+            .lib-css(order, 1);
+        }
+    }
+
+    .techtwo-widget--button {
+        .lib-css(order, 4);
+
+        &.first-in-row {
+            .lib-css(order, 3);
+        }
+    }
+
+    .home-feedback-company__wrapper {
+        iframe {
+            display: block;
+            margin: 0;
+            float: right;
+        }
+    }
+
+    .page-section__full-width {
+        .page-section__inner {
+            position: relative;
+
+            &:before {
+                .man-before();
+            }
+        }
+    }
+
+    .home-slider__wrapper {
+        padding-top: 20px;
+
+        .text-widget {
+            padding: 15px 30px;
+            overflow: hidden;
+
+            &:before {
+                content: url('../images/linkblock-homepage.png');
+                position: absolute;
+                bottom: -6px;
+                right: 0;
+            }
+
+            &__text {
+
+                ul {
+
+                    & > li {
+
+                        a {
+                            padding: 0 0 0 15px;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+
+
+
+//
+//
+//  ---------------------------------------------
+
+.mq-desktop-1024() {
+
+    .home-feedback-company__wrapper {
+
+        iframe {
+            float: right;
+            margin-right: 60px;
+        }
+
+        &:after {
+            display: table;
+            .lib-css(content, '');
+            clear: both;
+        }
+    }
+
+    .page-section__full-width {
+        .page-section__inner {
+            position: relative;
+
+            &:before {
+                left: 2%;
+            }
+        }
+    }
+
+}

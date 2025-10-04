@@ -1,0 +1,114 @@
+
+//
+//
+//  ---------------------------------------------
+
+@widget-text-title-desktop-large__font-size: 2.6rem;
+@widget-text-title__font-weight: 700;
+
+
+
+
+
+//
+//
+//  ---------------------------------------------
+
+.mq-all() {
+
+    .text-widget__title {
+        color: @primary__color;
+
+        span {
+            color: @text__color-grey-darkest;
+            font-family: @heading-font__additional;
+            font-size: 3rem;
+            font-weight: 400;
+        }
+    }
+
+    .text-widget__text {
+        .std-text();
+    }
+
+    .techtwo-widget.techtwo-widget--button {
+        margin: 30px 0;
+
+        a {
+            .lib-techtwo-button();
+            .right-arrow();
+            &:after {
+                font-size: 1.3rem;
+            }
+            text-decoration: none;
+        }
+
+        &.multiple-buttons {
+            margin: 0;
+
+            ul {
+                list-style-type: none;
+                padding-left: 0;
+                li {
+                    display: inline-block;
+                    margin: 0 0 15px 0;
+                }
+            }
+        }
+    }
+}
+
+
+
+
+
+//
+//
+//  ---------------------------------------------
+
+.mq-mobile-480() {
+    .techtwo-widget.techtwo-widget--button {
+        &.multiple-buttons {
+            ul {
+                li {
+                    margin: 0 20px 15px 0;
+                }
+            }
+        }
+    }
+}
+
+
+
+
+
+//
+//
+//  ---------------------------------------------
+
+.mq-desktop-768() {
+    .techtwo-widget.techtwo-widget--button {
+        &.multiple-buttons {
+            ul {
+                li {
+                    margin: 0 20px 15px 0;
+                }
+            }
+        }
+    }
+}
+
+
+
+
+
+//
+//
+//  ---------------------------------------------
+
+.mq-desktop-1024() {
+
+    .text-widget__text {
+        line-height: 1.8;
+    }
+}

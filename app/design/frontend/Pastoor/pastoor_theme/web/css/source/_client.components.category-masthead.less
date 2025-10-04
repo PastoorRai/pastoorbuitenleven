@@ -1,0 +1,38 @@
+
+//
+//
+//  ---------------------------------------------
+
+@category-masthead__margin: 0 0 30px;
+
+
+
+//
+//
+//  ---------------------------------------------
+
+.mq-all() {
+    .category-masthead__image-wrapper {
+        position: relative;
+    }
+
+    .category-masthead__image.category-image {
+        max-height: 300px;
+        width: 100%;
+        object-fit: cover;
+    }
+}
+
+.mq-desktop-768() {
+    .category-masthead__image-wrapper {
+        &:after {
+            position: absolute;
+            content: '';
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, white, transparent 40%, transparent);
+        }
+    }
+}

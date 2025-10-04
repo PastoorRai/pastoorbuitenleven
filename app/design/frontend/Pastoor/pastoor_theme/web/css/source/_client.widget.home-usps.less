@@ -1,0 +1,70 @@
+
+//
+//
+//  ---------------------------------------------
+
+.mq-all() {
+
+    .home-usps__wrapper {
+        margin: 30px 0;
+
+        &:after {
+            clear: both;
+            content: '';
+            display: table;
+        }
+    }
+
+    .home-usps {
+
+        .image-widget__wrapper {
+            .lib-css(display, flex);
+            .lib-css(align-items, center);
+            .lib-css(justify-content, flex-start);
+        }
+
+        .image-widget__image-wrapper {
+            margin-right: 30px;
+            width: 60px;
+            min-width: 60px;
+            max-width: 60px;
+        }
+
+        .image-widget__image {
+            margin: auto;
+            width: auto;
+        }
+
+        .image-widget__link,
+        .image-widget__text a {
+            color: @text__color-grey-darker;
+
+            .right-arrow();
+            
+            &:after {
+                color: @primary__color;
+            }
+
+            span {
+                white-space: nowrap;
+            }
+        }
+
+    }
+}
+
+
+
+
+
+//
+//
+//  ---------------------------------------------
+
+.mq-desktop-1024() {
+    .home-usps {
+        .image-widget__image-wrapper {
+            margin-right: 28px;
+        }
+    }
+}

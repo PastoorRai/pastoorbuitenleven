@@ -1,0 +1,85 @@
+
+//
+//
+//  ----------------------------------------
+
+.right-arrow() {
+    &:after {
+        content: '\f105';
+        display: inline-block;
+        font-family: FontAwesome;
+        font-size: 1.2rem;
+        width: 10px;
+        text-align: right;
+        transition: left 0.2s;
+    }
+}
+
+.bottom-rounded-badge() {
+    background: @background__light-grey;
+    border-radius: 0 0 18px 18px;
+    height: 40px;
+    overflow: hidden;
+    position: relative;
+    text-indent: 50px;
+    white-space: nowrap;
+    width: 35px;
+    &:before {
+        position: absolute;
+        top:50%;
+        left: 50%;
+        .lib-css(transform, translate(-50%, -50%));
+    }
+}
+
+.man-before() {
+    .lib-css(content, url('../images/man.png'));
+    width:267px;
+    height:398px;
+    display: block;
+    position: absolute;
+    bottom: 0;
+    z-index: 1;
+}
+
+.std-text() {
+    font-size: @std-text__font-size;
+    color: @std-text__color;
+    line-height: @std-text__line-height;
+}
+
+.stock-icon(@status: available) {
+    &:before{
+        content: '';
+        display: inline-block;
+        width: 10px;
+        height: 10px;
+        .lib-css(border-radius, 7.5px);
+        background-color: @secondary__color;
+        margin-right: 4px;
+
+        & when (@status = low) {
+            background-color: @color-orange;
+        }
+
+        & when (@status = unavailable) {
+            background-color: @color-red;
+        }
+    }
+}
+
+.phone-link(
+    @font-size: 1.8rem,
+    @margin-right: 5px
+) {
+    color: @text__color-grey-darker;
+    font-weight: 700;
+    font-size: @font-size;
+    .icon-phone();
+
+    &:before {
+        margin-right: @margin-right;
+        position: relative;
+        top: 12px;
+    }
+}

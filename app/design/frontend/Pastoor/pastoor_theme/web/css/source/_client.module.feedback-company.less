@@ -1,0 +1,74 @@
+
+//
+//
+//  _____________________________________________
+
+.mq-all() {
+
+    .feedbackcompany-small-score {
+        order: 1;
+
+        .rating-summary > span {
+            font-weight: bold;
+        }
+
+        .rating-result {
+            display: inline-block;
+            width: 70px;
+            height: 14px;
+            background: url('../images/star-grey.png');
+
+            span {
+                display: inline-block;
+                height: 14px;
+                background: url('../images/star-yellow.png');
+            }
+        }
+
+        a,
+        a:visited {
+            color: @text__color-grey;
+
+            & > span {
+                font-weight: bold;
+            }
+        } 
+    }
+}
+
+
+
+
+
+//
+//
+//  ---------------------------------------------
+
+.mq-desktop-1024() {
+
+    .feedbackcompany-small-score {
+
+        a {
+            display: block;
+        }
+    }
+}
+
+
+
+
+
+//
+//
+//  ---------------------------------------------
+
+.mq-desktop-1440() {
+
+    .feedbackcompany-small-score {
+        margin-right: 20px;
+
+        a {
+            display: inline-block;
+        }
+    }
+}

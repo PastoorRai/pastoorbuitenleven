@@ -1,0 +1,235 @@
+//
+//
+//  ---------------------------------------------
+
+@header-main-desktop__padding: 25px 0;
+@header-bar-desktop__background: #fff;
+@header-bar-desktop__padding: 0;
+@header-notice-desktop__padding: 0 0 5px 0;
+@header-mini-cart-desktop__margin: 0;
+@header-mini-cart-desktop-l__margin: 0;
+@header-mini-search-desktop-l__margin: 0 30px 0 0;
+@header-quick-links__color: @text__color-grey;
+
+
+
+
+//
+//
+//  _____________________________________________
+
+.mq-all() {
+
+    .header__bar {
+        border-bottom: 1px solid @border-color__base;
+        .lib-css(align-items, center);
+    }
+
+    .header__notice {
+
+        ul {
+            .lib-css(display, flex);
+            .lib-css(align-items, center);
+            .lib-css(justify-content, flex-start);
+        }
+
+        li {
+            display: inline-block;
+            color: @text__color-grey;
+            margin-right: 10px;
+
+            &:not(:last-child) {
+                display: none;
+                .icon-tick_small();
+
+                &:before {
+                    position: relative;
+                    top: -1px;
+                    float: left;
+                }
+
+            }
+
+        }
+
+    }
+
+    .header__quick-links {
+        li {
+            display: inline-block;
+            margin-right: 8px;
+        }
+
+        a {
+            &:link,
+            &:visited {
+                text-decoration: none;
+            }
+        }
+
+        .quick-links {
+            a {
+                &:hover,
+                &:active {
+                    text-decoration: underline;
+                }
+            }
+        }
+    }
+
+    .header__compare {
+        order: 4;
+
+        .compare {
+            margin-top: 0;
+        }
+    }
+
+    .feedbackcompany-small-widget {
+        display: none;
+    }
+}
+
+
+
+
+
+//
+//
+//  ---------------------------------------------
+
+.mq-mobile() {
+
+    .header__bar {
+        display: none;
+    }
+
+}
+
+
+
+
+
+//
+//
+//  ---------------------------------------------
+
+.mq-desktop-768() {
+
+    .header {
+        display: block;
+        position: fixed;
+        z-index: 99999;
+        background: @color-white;
+        right: 0;
+        left: 0;
+        top: 0;
+
+        .header__bar {
+            display: block;
+            will-change: display;
+            -webkit-transition: all 0.2s ease-in;
+            -moz-transition: all 0.2s ease-in;
+            -o-transition: all 0.2s ease-in;
+            transition: all 0.2s ease-in;
+        }
+
+        .header__main {
+            will-change: padding;
+            -webkit-transition: all 0.2s ease-in;
+            -moz-transition: all 0.2s ease-in;
+            -o-transition: all 0.2s ease-in;
+            transition: all 0.2s ease-in;
+        }
+
+        &.headroom--not-top {
+
+            .header__bar {
+                display: none;
+            }
+
+            .header__main {
+                padding: 10px 0;
+            }
+
+        }
+    }
+
+    .page-wrapper{
+        margin-top: 125px;
+    }
+
+    .main-content{
+        margin-top: 200px;
+    }
+
+    .header__bar {
+        font-size: 1.2rem;
+    }
+
+    .header__logo {
+        max-width: 337px;
+        max-height: 54px;
+    }
+
+    .header__mini-search {
+        order: 2;
+    }
+
+    .header__quick-links {
+        .lib-css(align-self, center);
+        padding-bottom: 8px;
+    }
+
+}
+
+
+
+
+
+//
+//
+//  ---------------------------------------------
+
+.mq-desktop-1024() {
+    .header__bar {
+        font-size: 1.3rem;
+    }
+
+    .feedbackcompany-small-widget {
+        display: block;
+    }
+
+    .header__bar-inner{
+        .header__notice {
+            font-size: 1.1rem;
+            max-width: 60%;
+
+            li:not(:last-child) {
+                display: inline-block;
+            }
+        }
+    }
+}
+
+
+
+
+//
+//
+//  ---------------------------------------------
+
+.mq-desktop-1440() {
+    .header__notice {
+        font-size: 1.4rem;
+        max-width: 50%;
+
+        li:not(:last-child):before {
+            top: 0;
+        }
+    }
+
+    .header__bar {
+        font-size: 1.4rem;
+    }
+}

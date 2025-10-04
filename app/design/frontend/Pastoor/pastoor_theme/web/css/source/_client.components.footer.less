@@ -1,0 +1,213 @@
+@footer__background-color: #f2f2f2;
+@footer-link__color: #656066;
+@footer-link__font-size: @std-text__font-size;
+@footer-title__color: @text__color-grey-darker;
+@footer-title__font-size: 1.7rem;
+
+@copyright__color: #fff;
+@copyright__font-size: @std-text__font-size;
+@copyright__font-weight: 700;
+@copyright__text-transform: capitalize;
+
+@absolute-footer-link__color: #fff;
+@absolute-footer-link__font-size: @std-text__font-size;
+@absolute-footer-link__text-decoration: none;
+@absolute-footer-link__hover__text-decoration: underline;
+
+@newsletter-input__height: 42px;
+
+//
+//
+//  _____________________________________________
+
+.mq-all() {
+    .footer {
+        background: @background__grey-dotted;
+        border-top: 1px solid @border-color__base;
+    }
+
+    .footer__column {
+        p {
+            margin-bottom: 23px;
+        }
+        strong {
+            font-weight: 500;
+        }
+
+        li {
+            padding-top: 7px;
+            margin: 0;
+        }
+    }
+
+    .footer__column-wrapper {
+
+        .footer__column:first-child {
+            a,
+            a:visited {
+                color: @primary__color;
+                font-weight: 700;
+
+                .right-arrow();
+            }
+
+            ul {
+
+                li:nth-child(4) {
+                    margin-top: 20px;
+                }
+                li:last-child {
+                    font-weight: 700;
+
+                    a,
+                    a:visited {
+                        color: @footer-link__color;
+
+                        &:after {
+                            display: none;
+                        }
+                    }
+                }
+            }
+        }
+
+        .footer__column:nth-child(2),
+        .footer__column:nth-child(3) {
+            li:before {
+                content: '\f105';
+                display: inline-block;
+                font-family: FontAwesome;
+                font-size: 1.2rem;
+                font-weight: 400;
+                width: 15px;
+                transition: left 0.2s;
+            }
+
+        }
+
+        .footer__column:last-child {
+            ul {
+                li {
+                    display: inline-block;
+                    margin-right: 12px;
+                }
+            }
+        }
+    }
+
+    .footer__social-wrapper,
+    .footer__newsletter-wrapper {
+        padding: 30px 15px;
+
+        .newsletter__title {
+            display: none;
+        }
+
+        p {
+            color: @footer-link__color;
+            font-size: @footer-link__font-size;
+            margin-bottom: 23px;
+            line-height: @std-text__line-height;
+        }
+
+        strong {
+            color: @footer-title__color;
+            font-size: @footer-title__font-size;
+            font-weight: 500;
+        }
+    }
+
+    .footer__social-wrapper {
+
+        p:not(:first-child) {
+            margin: 0;
+        }
+    }
+
+    .newsletter__action--subscribe {
+        .lib-techtwo-button(primary);
+        .right-arrow();
+        &:after {
+            font-size: 1.3rem;
+        }
+    }
+
+    .footer__absolute {
+        .lib-css(background, linear-gradient(#0065aa, #0069ad, #006eb1));
+    }
+}
+
+.mq-desktop-768() {
+
+    .footer__top-section-wrapper {
+        border-bottom: 1px solid @border-color__base;
+    }
+
+    .footer__top-section {
+        .lib-css(display, flex);
+    }
+
+    .footer__social-wrapper {
+        .lib-css(flex, 1 1 25%);
+    }
+
+    .footer__newsletter-wrapper {
+        .lib-css(flex, 1 1 75%);
+    }
+
+    .footer__copyright,
+    .footer__copyright-links li {
+        margin-right: 25px;
+    }
+}
+
+.mq-desktop-1024() {
+
+    .footer__column-wrapper--four-columns {
+
+        .footer__column {
+            width: 22%;
+
+            &:nth-child(2) {
+                width: 34%;
+
+                ul {
+                    float: left;
+                    width: 50%;
+                }
+            }
+        }
+    }
+
+    .footer__social-wrapper {
+        .lib-css(flex, 1 1 30%);
+    }
+
+    .footer__newsletter-wrapper {
+        .lib-css(flex, 1 1 70%);
+    }
+}
+
+.mq-desktop-1440() {
+
+    .footer__social-wrapper {
+        .lib-css(flex, 1 1 22%);
+    }
+
+    .footer__newsletter-wrapper {
+        .lib-css(flex, 1 1 78%);
+    }
+
+    .footer__newsletter-wrapper {
+
+        p:nth-child(2) {
+            float: left;
+            width: 45%;
+        }
+
+        .newsletter {
+            float: right;
+            width: 50%;
+        }
+    }
+}

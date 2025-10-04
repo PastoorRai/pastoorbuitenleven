@@ -1,0 +1,107 @@
+
+//
+//
+//  ---------------------------------------------
+
+@layered-navigation-title__color: @primary__color;
+@layered-navigation-title__font-size: 2.2rem;
+@layered-navigation-title__margin: 0 0 15px;
+
+@layered-navigation-title-desktop__display: block;
+@layered-navigation-title-desktop__font-size: 2.7rem;
+
+@layered-navigation-active-filters-main-desktop__background: url('../images/background-grey.png');
+@layered-navigation-active-filters-main-desktop__border-radius: 0;
+
+@layered-navigation-filter-option-title__padding: 7px 15px;
+@layered-navigation-filter-option-title__color: @text__color-grey-darker;
+@layered-navigation-filter-option-title__font-size: 1.8rem;
+
+@layered-navigation-filter-option-link__padding:  0 0 5px 7px;
+@layered-navigation-filter-option-link__margin: 0;
+
+@layered-navigation-filter-option-count__color: @layered-navigation-filter-option-link__color;
+
+@layered-navigation-filter-option-content-desktop__padding: 0;
+
+@layered-navigation-main-desktop__background: none;
+@layered-navigation-main-desktop__border: 0;
+@layered-navigation-main-desktop__border:0;
+
+@layered-navigation-main-desktop__padding: 5px 0;
+
+
+
+
+
+//
+//
+//  ---------------------------------------------
+
+.mq-all() {
+
+    .layered-navigation__title {
+        font-family: @button__font-family;
+    }
+
+    .custom-control__indicator {
+        display: none;
+    }
+
+    .layered-navigation__clear-filters {
+        .right-arrow();
+        color: @secondary__color;
+
+        &:visited {
+            color: @secondary__color;
+        }
+
+        &:hover,
+        &:focus,
+        &:active {
+            color: #fff;
+        }
+    }
+
+    .layered-navigation__filter-option-link {
+        &:visited {
+            color: @layered-navigation-filter-option-link__color;
+        }
+    }
+
+    a.swatch-attribute__options-link-layered {
+        &:hover {
+            text-decoration: none;
+        }
+    }
+
+    .swatch-attribute__option.swatch-attribute__option--image {
+        background-size: cover !important;
+    }
+}
+
+
+
+
+
+//
+//
+//  ---------------------------------------------
+
+.mq-desktop-768() {
+
+    .layered-navigation__trigger {
+        display: none;
+    }
+
+    .custom-control--checkbox {
+        padding-left: 0;
+    }
+
+    .layered-navigation__filter-option-title {
+        padding-left: 0;
+        padding-right: 0;
+        border-width: 0;
+    }
+
+}

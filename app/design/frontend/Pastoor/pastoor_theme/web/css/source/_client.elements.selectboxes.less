@@ -1,0 +1,30 @@
+
+//
+//
+//  ---------------------------------------------
+
+@select__background: url('../images/blue-arrow.png') right  center no-repeat;
+
+select:focus {
+    background: @select__background;
+}
+
+
+
+//
+//
+//  ---------------------------------------------
+
+.select-styling() {
+    position: relative;
+    &:before {
+        content: '';
+        display: block;
+        width: 10px;
+        height: 10px;
+        background: red;
+        position: absolute;
+        top: 10px;
+        right: 10px;
+    }
+}

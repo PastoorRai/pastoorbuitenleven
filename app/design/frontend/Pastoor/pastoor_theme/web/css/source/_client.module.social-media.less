@@ -1,0 +1,71 @@
+
+//
+//  Social media
+//  _____________________________________________
+
+.mq-all() {
+
+    .social-links__item {
+        display: inline-block;
+        margin-right: 10px;
+    }
+
+    .social-links__link {
+        background: #fff;
+        .lib-css(border-radius, 20px);
+        border: 1px solid @secondary__color;
+        box-shadow: @button__box-shadow;
+        display: inline-block;
+        height: 45px;
+        position: relative;
+        width: 45px;
+
+        &:before {
+            content: '';
+            display: block;
+            left: 50%;
+            position: absolute;
+            top: 50%;
+            transform: translate(-50%, -50%);
+        }
+
+        &:hover {
+            box-shadow: @box-shadow__highlighted;
+        }
+    }
+
+    .social-links__link--instagram {
+        .icon-instagram();
+    }
+
+    .social-links__link--twitter {
+        .icon-twitter();
+    }
+
+    .social-links__link--facebook {
+        .icon-facebook();
+    }
+
+    .social-links__link--linkedin {
+        .sprite-icon();
+        &:before {
+            width: 26px;
+            height: 26px;
+            background: url('../images/linkedin.svg') no-repeat;
+            background-size: contain;
+            background-position: center;
+            transform: translate(-50%, -55%);
+        }
+    }
+
+    .social-links__link--google_plus {
+        .sprite-icon();
+        &:before {
+            width: 29px;
+            height: 29px;
+            background: url('../images/icon-google-plus@2x.png') no-repeat;
+            background-size: contain;
+            background-position: center;
+        }
+    }
+}

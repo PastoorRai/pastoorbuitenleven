@@ -1,0 +1,51 @@
+
+//
+//
+//  ---------------------------------------------
+
+@mini-search-action-icon__font-color: @secondary__color;
+
+
+
+//
+//
+//  ---------------------------------------------
+
+.mq-all() when (@mini-search-variant = default) {
+    .search-autocomplete {
+        z-index: 1000;
+    }
+
+    .mini-search__autocomplete {
+        display: none !important;
+    }
+}
+
+
+//
+//
+//  _____________________________________________
+
+.mq-desktop-768() {
+    .mini-search__action {
+        .lib-button-reset();
+        .icon-search();
+        position: relative;
+        width: 42px;
+        border-radius: 21px;
+        text-indent: 50%;
+        white-space: nowrap;
+        overflow: hidden;
+
+        &:before {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+
+        &:hover {
+            box-shadow: none;
+        }
+    }
+}

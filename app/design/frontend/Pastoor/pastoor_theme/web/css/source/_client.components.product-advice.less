@@ -1,0 +1,128 @@
+
+//
+//
+//  ---------------------------------------------
+
+.mq-all() {
+
+    .product-advice-blog {
+        max-width: 100%;
+
+        .techtwo-widget--button {
+            width: 100%;
+        }
+    }
+
+    .product-advice {
+        max-width: 100%;
+        margin-bottom: 30px;
+
+        .techtwo-widget {
+            float: none;
+
+            &.techtwo-widget--button {
+                margin: 20px 0;
+            }
+        }
+    }
+
+}
+
+
+
+
+
+//
+//
+//  ---------------------------------------------
+
+.mq-mobile-640() {
+
+    .product-advice-blog {
+        .lib-css(display, flex);
+        .lib-css(justify-content, space-between);
+    }
+
+    .product-advice {
+        .techtwo-widget {
+            padding-left: 0;
+        }
+    }
+
+    .product-advice,
+    .product-blog {
+        width: 50%;
+    }
+}
+
+
+
+
+
+//
+//
+//  ---------------------------------------------
+
+.mq-mobile-640-max() {
+    .product-advice {
+        .techtwo-widget {
+            padding-left: 0;
+            padding-right: 0;
+        }
+    }
+}
+
+
+
+
+
+//
+//
+//  ---------------------------------------------
+
+.mq-desktop-768() {
+
+    .product-advice-blog {
+        .lib-css(display, flex);
+        .lib-css(justify-content, space-between);
+    }
+
+    .product-advice {
+        width: 60%;
+    }
+    .product-blog {
+        width: 40%;
+    }
+
+}
+
+
+
+
+
+//
+//
+//  ---------------------------------------------
+
+.mq-desktop-1024() {
+
+    .product-advice {
+        box-sizing: border-box;
+        padding-left: 300px;
+        margin-right: 30px;
+        width: calc(~'70% - 30px');
+        position: relative;
+        border-bottom: 1px solid @border-color__base;
+
+        &:before {
+            .man-before();
+            left: 30px;
+        }
+
+
+    }
+    .product-blog {
+        width: 30%;
+    }
+
+}

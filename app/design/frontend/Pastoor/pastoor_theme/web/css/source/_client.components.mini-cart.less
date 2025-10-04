@@ -1,0 +1,198 @@
+
+//
+//
+//  ---------------------------------------------
+
+@mini-cart-counter__background: @primary__color;
+
+
+
+
+//
+//
+//  ---------------------------------------------
+
+.mq-all() {
+
+    .mini-cart__items-wrapper {
+        padding: 15px 0;
+    }
+
+    .mini-cart__counter {
+        position: relative;
+        left: -20px;
+        top: -10px;
+        margin-right: -20px;
+    }
+
+    .mini-cart__trigger-icon {
+        .icon-mini-cart();
+    }
+
+    .mini-cart__total-items-count {
+        font-weight: 700;
+    }
+    
+    .mini-cart__total-items-label {
+        color: @text__color__muted;
+    }
+
+    .mini-cart__total-message,
+    .mini-cart__product-name-qty,
+    .mini-cart__product-name-qty-separator {
+        display: none;
+    }
+
+    .mini-cart__subtotal {
+        font-weight: 700;
+        font-size: 1.6rem;
+
+        .price-excluding-tax{
+            color: @text__color__muted;
+            font-weight: normal;
+            font-size: 1.2rem;
+        }
+    }
+
+    .mini-cart__subtotal-label {
+        color: @text__color__muted;
+        display: block;
+        font-weight: 400;
+        font-size: 1.4rem;
+    }
+
+    .mini-cart__product {
+        padding: 15px 0;
+    }
+
+    .mini-cart__product-details{
+        .price-excluding-tax{
+            color: @text__color__muted;
+            font-weight: normal;
+            font-size: 1.2rem;
+        }
+    }
+
+    .mini-cart__product-link {
+        display: block;
+        font-size: 1.5rem;
+        text-decoration: none;
+        font-weight: 500;
+    }
+
+    .mini-cart__product-price {
+        display: inline-block;
+        float: none;
+        font-size: 1.5rem;
+        font-weight: 700;
+        padding-top: 8px;
+    }
+
+    .mini-cart__product-qty-label {
+        display: inline-block;
+        font-size: 1.5rem;
+        width: 85px;
+    }
+
+    input.mini-cart__product-qty {
+        font-size: 1.5rem;
+        height: 39px;
+        width: 70px;
+    }
+
+    .mini-cart__product-qty-update {
+        height: 39px;
+        font-size: 1.4rem;
+    }
+
+    .mini-cart__actions {
+        background: @background__light-grey;
+        border-top: 1px solid @border-color__base;
+        margin: -1px -30px -30px -30px;
+        padding: 20px 20px 10px;
+        position: relative;
+
+        &:before {
+            background: url('../images/background.png');
+            content: '';
+            display: block;
+            height: 100%;
+            left: 0;
+            opacity: 0.4;
+            position: absolute;
+            top: 0;
+            width: 100%;
+            z-index: 1;
+        }
+
+        .mini-cart__actions-primary,
+        .mini-cart__actions-secondary {
+            position: relative;
+            z-index: 2;
+        }
+
+        .mini-cart__action-cart,
+        .mini-cart__action-cart:visited {
+            color: @secondary__color;
+        }
+
+        .mini-cart__action-cart:hover,
+        .mini-cart__action-cart:active {
+            color: #fff;
+        }
+    }
+
+    .mini-cart {
+        .dropdown__trigger {
+            border-radius: 10px 10px 0 0;
+        }
+    }
+}
+
+
+
+
+
+//
+//
+//  ---------------------------------------------
+
+.mq-mobile() {
+
+    .header__mini-cart {
+        margin: 0;
+    }
+
+    .mini-cart {
+        .dropdown__trigger {
+            padding: 5px 0;
+        }
+    }
+}
+
+
+
+
+
+//
+//
+//  ---------------------------------------------
+
+.mq-desktop-768() {
+
+    .mini-cart {
+        .dropdown__trigger {
+            padding-top: 10px;
+
+            &.active {
+                &:before {
+                    z-index: 1001;
+                }
+            }
+        }
+
+        .dropdown__content {
+            z-index: 1000;
+        }
+    }
+}
